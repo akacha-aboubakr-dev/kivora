@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Android 12+ system splash: same dark background, so it hands over seamlessly to the in-app animated splash. -->
+    <style name="Theme.Kivora" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kivora_bg</item>
+        <item name="android:statusBarColor">@color/kivora_bg</item>
+        <item name="android:navigationBarColor">@color/kivora_bg</item>
+        <item name="android:windowSplashScreenBackground">@color/kivora_bg</item>
+        <item name="android:windowSplashScreenAnimationDuration">200</item>
+    </style>
+</resources>

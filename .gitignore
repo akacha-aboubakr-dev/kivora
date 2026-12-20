@@ -1,0 +1,18 @@
+# secrets and machine-specific files: never commit
+local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# build output
+build/
+.gradle/
+.kotlin/
+*.apk
+*.aab
+
+# IDE
+*.iml
+.idea/
+captures/
+.DS_Store

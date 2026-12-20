@@ -1,0 +1,8 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keep,includedescriptorclasses class com.kivora.tv.**$$serializer { *; }
+-keepclassmembers class com.kivora.tv.** { *** Companion; }
+-keepclasseswithmembers class com.kivora.tv.** { kotlinx.serialization.KSerializer serializer(...); }
+-dontwarn org.bouncycastle.**
+-dontwarn org.conscrypt.**
+-dontwarn org.openjsse.**

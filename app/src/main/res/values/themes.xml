@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kivora_bg">#0C0B11</color>
+    <color name="kivora_coral">#F43F5E</color>
+    <style name="Theme.Kivora" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/kivora_bg</item>
+        <item name="android:statusBarColor">@color/kivora_bg</item>
+        <item name="android:navigationBarColor">@color/kivora_bg</item>
+    </style>
+    <style name="Theme.Kivora.Player" parent="Theme.Kivora">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

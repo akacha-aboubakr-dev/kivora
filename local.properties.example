@@ -1,0 +1,3 @@
+sdk.dir=/path/to/Android/Sdk
+tmdb.apiKey=YOUR_TMDB_V3_API_KEY
+tmdb.token=YOUR_TMDB_READ_ACCESS_TOKEN
